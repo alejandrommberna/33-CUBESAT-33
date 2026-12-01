@@ -41,3 +41,15 @@ mpu.setXGyroOffset(228);
 mpu.setYGyroOffset(-93);
 
 mpu.setZGyroOffset(52);
+
+
+
+
+
+
+
+
+
+Rueda de reaccion: 
+
+<https://www.youtube.com/watch?v=j6XKsEPyX3o&t=1s>
