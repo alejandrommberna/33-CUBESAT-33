@@ -28,7 +28,9 @@ Este filtro es el más usado por su fácil implementación, usaremos el ángulo 
 
 Esta combinación es debida a que si usamos solo la lectura del acelerómetro, nuestras lecturas serán susceptibles de movimientos rápidos del IMU o fuerzas externas. A si mismo, si usamos solo las lecturas del giroscopio el drift será muy grande.
 
-La ecuación para calcular el ángulo usando el filtro de complemento es: ![imagen 20261201 174514](imagenes/imagen-20261201-174514.png "imagen 20261201 174514")
+La ecuación para calcular el ángulo usando el filtro de complemento es: 
+
+![imagen 20261201 174948](imagenes/imagen-20261201-174948.png)
 
 De esta manera estaríamos aplicando un filtro pasa bajos al acelerómetro, amortiguando las variaciones bruscas de aceleración. Y el ángulo calculado por el giroscopio tiene un filtro pasa alto, teniendo gran influencia cuando hay rotaciones rápidas. 
 
