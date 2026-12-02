@@ -37,3 +37,19 @@ De esta manera estaríamos aplicando un filtro pasa bajos al acelerómetro, amor
 
 
 <https://www.youtube.com/watch?v=j6XKsEPyX3o&t=1s>
+
+
+
+## **Reaction Wheel:**
+
+La rueda de reacción es un motor con un volante de inercia, si acelera la rueda en un sentido, el cubesat girara en el contrario, esto sirve para apuntar el cubesat donde queramos.
+
+En cubesat profesionales se utilizan 3 ejes, con los que se controlan x y z. En un cubesat amateur carece de sentido por la limitación de simularlo en casa. 
+
+
+
+![whatsapp image 2026 12 02 at 02.22.31 2](imagenes/whatsapp-image-2026-12-02-at-02.22.31-2.jpeg)
+
+Para apuntar el cubesat donde nosotros queramos, necesitaremos el ángulo del MPU6050 y con un **DRV8833** controláremos del motor a diferentes velocidades. 
+
+## **DRV8833:**
